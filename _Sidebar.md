@@ -1,0 +1,1 @@
+Looking for information about how to create a plugin or theme? Take a look at the [`PLUGINS.md` file](https://github.com/zeit/hyper/blob/canary/PLUGINS.md) in the Hyper repo.
