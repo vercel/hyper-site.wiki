@@ -1,4 +1,4 @@
-We'd love to have your Hyper plugin or theme listed on the Hyper Store! If you want to add your plugin or theme to the Hyper Store list, follow the instructions that follow.
+We'd love to have your Hyper plugin or theme listed in the Hyper Store! If you want to add your plugin or theme to the Hyper Store list, follow the instructions that follow.
 
 ## 1. Create your plugin or theme
 Follow the instructions detailed in the Hyper repo in the [`PLUGINS.md` file](https://github.com/zeit/hyper/blob/canary/PLUGINS.md).
@@ -6,7 +6,7 @@ Follow the instructions detailed in the Hyper repo in the [`PLUGINS.md` file](ht
 ## 2. Publish your plugin or theme to npm
 For users to easily install your package, we use npm as the underlying service, therefore your plugin or theme needs to be published to npm. We suggest that your plugin is named with the prefix `hyper-` (for example `hyper-native`) and has either `hyper-plugin` or `hyper-theme` as a keyword depending on the type of your package. This will help users easily identify your package as a Hyper plugin or theme.
 
-Along with the previous suggestion it'd be really helpful, if your plugin if open-sourced, to provide a repository in your `package.json` so that the security conscious user will be able to review your code easily. You can read more about adding a repository to your `package.json` here: https://docs.npmjs.com/files/package.json#repository
+Along with the previous suggestion, it'd be really helpful if your plugin if open-sourced, to provide a repository in your `package.json` so that the security conscious user will be able to review your code easily. You can read more about adding a repository to your `package.json` here: https://docs.npmjs.com/files/package.json#repository
 
 ## 3. Submit your plugin or theme to Hyper Store
 simply edit the [plugins.json file](https://github.com/zeit/hyper-plugins/blob/master/plugins.json) and add the following information:
@@ -28,12 +28,12 @@ simply edit the [plugins.json file](https://github.com/zeit/hyper-plugins/blob/m
       "#eff0eb",
       "#282a36"
     ],
-    // The timestamp of the date in which you added your plugin or theme to this repo. (use `Date.now()` in
-    // your browsers console to get the current timestamp)
+    // The timestamp of the date in which you added your plugin or theme to this repo.
+    // (Use npx to run `npx date-now-cli` in your terminal or use `Date.now()` in your browser's console to get the current timestamp)
     "dateAdded": "1521644449784"
 }
 ```
-_**Note**: The example is written in the format expected in the file but it contains comments that do not go into the file, but are just there to give more information on what you can provide._
+_**Note**: The example is written in the format expected in the file but it contains comments that do not go into the file but are just there to give more information on what you can provide._
 
 After you've edited the `plugins.json` file, you can submit a pull-request to this repo with your changes. Once you've done that, we'll review it and if it's all good, we'll accept!
 
